@@ -1,0 +1,8 @@
+const express=require("express");
+const {handleUserSignUp,handleUserLogin}=require("../controllers/user");
+const router=express.Router();
+const User=require("../models/users");
+
+router.post("/signup",handleUserSignUp);
+router.post("/login",handleUserLogin);
+module.exports=router;

@@ -1,0 +1,1 @@
+{"name":"Local: 1","url":"c:\\Users\\risha\\URL_SHORTENER\\middlewares\\1.cpp","tests":[{"id":1768663840564,"input":"4\n4\n2 3 4 1\n3\n2 3 1\n5\n3 4 1 2 5\n5\n3 1 4 2 5\n","output":"YES\nNO\nYES\nNO"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\risha\\URL_SHORTENER\\middlewares\\1.cpp","group":"local","local":true}
